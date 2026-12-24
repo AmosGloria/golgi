@@ -9,7 +9,7 @@ function About() {
         <div className="grid items-stretch gap-8 lg:grid-cols-[0.92fr_1.08fr] lg:gap-12 xl:gap-16">
           <div className="relative min-h-96 sm:min-h-125 lg:min-h-140">
             <div className="absolute inset-y-0 right-0 w-[92%] rounded-(--radius-feature) bg-primary-light" />
-            <div className="absolute inset-5 right-5 overflow-hidden rounded-[calc(var(--radius-feature)-0.25rem)] shadow-[0_24px_70px_rgba(36,36,36,0.16)] sm:inset-7 sm:right-7">
+            <div className="absolute inset-5 right-5 rounded-[calc(var(--radius-feature)-0.25rem)] shadow-[0_24px_70px_rgba(36,36,36,0.16)] sm:inset-7 sm:right-7">
               <Image
                 src={SkillsOutreach}
                 alt="Young people receiving skills and educational support from GOLGI"
@@ -20,7 +20,7 @@ function About() {
               <div className="absolute inset-0 bg-linear-to-t from-secondary/35 via-transparent to-transparent" />
             </div>
 
-            <div className="absolute bottom-0 left-0 w-[58%] rounded-(--radius-control) border border-white/70 bg-white p-4 shadow-[0_16px_40px_rgba(36,36,36,0.14)] sm:w-64 sm:p-5">
+            <div className="absolute top-16 left-0 w-[58%] rounded-(--radius-control) border border-white/70 bg-white p-4 shadow-[0_16px_40px_rgba(36,36,36,0.14)] sm:w-64 sm:p-5">
               <p className="text-3xl font-bold leading-none text-primary-dark sm:text-4xl">Youth</p>
               <p className="mt-2 text-sm font-semibold leading-5 text-secondary">
                 Empowered for meaningful impact
