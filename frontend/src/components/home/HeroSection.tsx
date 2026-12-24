@@ -47,20 +47,20 @@ function HeroSection() {
           <div className="mt-8 flex flex-wrap gap-4">
             <Link
               href="/our-impact"
-              className="rounded-[var(--radius-control)] bg-primary-dark px-6 py-3 text-sm font-semibold text-white transition hover:bg-secondary"
+              className="rounded-(--radius-control) bg-primary-dark px-6 py-3 text-sm font-semibold text-white transition hover:bg-secondary"
             >
             Our Impact
             </Link>
             <Link
               href="/get-involved"
-              className="rounded-[var(--radius-control)] border border-primary-dark px-6 py-3 text-sm font-semibold text-primary-dark transition hover:bg-primary-light"
+              className="rounded-(--radius-control) border border-primary-dark px-6 py-3 text-sm font-semibold text-primary-dark transition hover:bg-primary-light"
             >
               Get Involved
             </Link>
           </div>
         </div>
 
-        <div className="w-full overflow-hidden rounded-[var(--radius-feature)] bg-white shadow-[0_20px_60px_rgba(36,36,36,0.16)]">
+        <div className="w-full overflow-hidden rounded-(--radius-feature) bg-white shadow-[0_20px_60px_rgba(36,36,36,0.16)]">
           <div className="relative h-80 sm:h-97.5 lg:h-125">
             {heroImages.map((image, index) => (
               <Image

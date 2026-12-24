@@ -1,11 +1,11 @@
 import HeroSection from "@/components/home/HeroSection";
-import WhoWeAre from "@/components/home/WhoWeAre";
+import About from "@/components/home/who-we-are";
 
 export default function Home() {
   return (
     <>
       <HeroSection />
-      <WhoWeAre />
+      <About />
     </>
   );
 }
