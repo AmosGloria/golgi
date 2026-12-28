@@ -1,22 +1,23 @@
+"use client";
 import Link from "next/link"
 import Image from "next/image"
 import BookOutreachOne from "@/assets/images/books-outreach/book1.jpeg"
 import BookOutreachTwo from "@/assets/images/books-outreach/book2.jpeg"
-import VisioneerOne from "@/assets/images/visioneer/visioneer1.jpeg"
-import VisioneerTwo from "@/assets/images/visioneer/visioneer2.jpeg"
+import { useRouter } from "next/navigation"
 
 export default function Education() {
+  const router = useRouter();
   return (
     <main>
       <section className="bg-primary-light py-4 lg:px-6">
         <div className="mx-auto w-[90%] max-w-480">
-          <Link
-            href="/"
-            className="inline-flex items-center gap-2 text-sm font-bold text-primary-dark transition hover:text-secondary"
+          <button
+            onClick={()=>{router.back()}}
+            className="inline-flex cursor-pointer items-center gap-2 text-sm font-bold text-primary-dark transition hover:text-secondary"
           >
             <span aria-hidden="true">←</span>
-            Back to home
-          </Link>
+            Go Back 
+          </button>
 
           <div className="grid items-center gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-14">
             <div className="max-w-xl">

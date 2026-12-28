@@ -2,10 +2,10 @@ import type { ComponentType } from "react"
 import { notFound } from "next/navigation"
 import YouthEmpowerment from "../components/youth-empowerment"
 import Education from "../components/education"
-import GirlChildDevelopment from "../components/girl-child-development"
 import SocialAdvocacy from "../components/social-advocacy"
 import HumanitarianServices from "../components/humanitarian-services"
 import SportsAndRecreation from "../components/sports-and-recreation"
+import GirlChildDevelopment from "../components/gir-child-development"
 
 const programmeComponents: Record<string, ComponentType> = {
   "youth-empowerment": YouthEmpowerment,
