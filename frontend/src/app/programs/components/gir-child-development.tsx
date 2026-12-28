@@ -11,11 +11,11 @@ export default function GirlChildDevelopment() {
   const router = useRouter()
   return (
     <main>
-      <section className="overflow-hidden bg-primary-light">
+      <section className="overflow-hidden bg-primary-light py-4 lg:px-6">
         <div className="mx-auto w-[90%] max-w-480">
           <button
             onClick={()=>{router.back()}}
-            className="inline-flex items-center gap-2 text-sm font-bold text-primary-dark transition hover:text-secondary"
+            className="inline-flex cursor-pointer items-center gap-2 text-sm font-bold text-primary-dark transition hover:text-secondary"
           >
             <span aria-hidden="true">←</span>
             Go Back
