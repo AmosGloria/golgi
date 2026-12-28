@@ -19,15 +19,15 @@ function SiteNav() {
             <Link href="/">
           <Logo/>
         </Link>
-        <div className="hidden items-center gap-6 text-sm font-semibold text-foreground sm:flex lg:gap-8">
-          <Link href="/about" className="transition hover:text-primary-dark">About</Link>
+        <div className="hidden items-center gap-10 text-[18px] text-foreground sm:flex lg:gap-18">
+          <Link href="/about" className="transition hover:text-primary-dark">ABOUT</Link>
           <div className="group relative">
             <Link
               href="/#programmes"
               className="flex items-center gap-1.5 py-5 transition hover:text-primary-dark"
               aria-haspopup="true"
             >
-              Programs
+              PROGRAMS
               <span
                 aria-hidden="true"
                 className="text-[10px] transition-transform duration-200 group-hover:rotate-180"
@@ -36,13 +36,13 @@ function SiteNav() {
               </span>
             </Link>
 
-            <div className="invisible absolute right-1/2 top-full z-30 w-[560px] translate-x-1/2 translate-y-2 opacity-0 transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
-              <div className="grid grid-cols-2 gap-1 rounded-[var(--radius-feature)] border border-border/70 bg-white p-3 shadow-[0_24px_70px_rgba(36,36,36,0.18)]">
+            <div className="invisible absolute right-1/2 top-full z-30 w-140 translate-x-1/2 translate-y-2 opacity-0 transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
+              <div className="grid grid-cols-2 gap-1 rounded-(--radius-feature) border border-border/70 bg-white p-3 shadow-[0_24px_70px_rgba(36,36,36,0.18)]">
                 {programmes.map((programme) => (
                   <Link
                     key={programme.slug}
                     href={`/programs/${programme.slug}`}
-                    className="rounded-[var(--radius-control)] px-4 py-3 transition hover:bg-primary-light"
+                    className="rounded-(--radius-control) px-4 py-3 transition hover:bg-primary-light"
                   >
                     <span className="block text-sm font-bold text-secondary">{programme.title}</span>
                     <span className="mt-1 block text-xs font-medium leading-5 text-muted">
@@ -53,13 +53,13 @@ function SiteNav() {
               </div>
             </div>
           </div>
-          <Link href="/blog" className="transition hover:text-primary-dark">Blog</Link>
-          <Link href="/contact" className="transition hover:text-primary-dark">Contact</Link>
+          <Link href="/blog" className="transition hover:text-primary-dark">BLOG</Link>
+          <Link href="/contact" className="transition hover:text-primary-dark">CONTACT</Link>
           <Link
             href="/donate"
             className="rounded-(--radius-control) bg-primary-dark px-4 py-2 text-white transition hover:bg-secondary"
           >
-            Donate
+            DONATE
           </Link>
         </div>
       </div>
