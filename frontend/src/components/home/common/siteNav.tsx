@@ -1,6 +1,7 @@
 import React from 'react'
 import Link from 'next/link'
 import Logo from './logo'
+import MobileNav from './mobileNav'
 
 const programmes = [
   { title: 'Youth Empowerment', slug: 'youth-empowerment', label: 'Skills & Training' },
@@ -14,12 +15,12 @@ const programmes = [
 
 function SiteNav() {
   return (
-    <nav className='max-w-480 shadow py-3 bg-white'>
+    <nav className='max-w-480 shadow bg-white'>
       <div className='w-[90%] mx-auto flex justify-between items-center'>
             <Link href="/">
           <Logo/>
         </Link>
-        <div className="hidden items-center gap-10 text-[18px] text-foreground sm:flex lg:gap-18">
+        <div className="hidden items-center gap-10 text-[16px] text-foreground md:flex lg:gap-18">
           <Link href="/about" className="transition hover:text-primary-dark">ABOUT</Link>
           <div className="group relative">
             <Link
@@ -62,6 +63,7 @@ function SiteNav() {
             DONATE
           </Link>
         </div>
+        <MobileNav />
       </div>
     </nav>
   )
