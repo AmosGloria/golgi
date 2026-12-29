@@ -1,1 +1,0 @@
-console.log("GOLGI backend is running");
