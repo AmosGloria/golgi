@@ -1,20 +1,38 @@
 import "dotenv/config"
 import { createClient } from "@supabase/supabase-js"
 
-const supabaseUrl = process.env.SUPABASE_URL
-const supabaseServiceRoleKey = process.env.SUPABASE_SERVICE_ROLE_KEY
+const nextPubicSupabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL
+const supabaseSecretKey = process.env.SUPABASE_SECRET_KEY
+const supabasePublishableKey = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY
 
-if (!supabaseUrl) {
-  throw new Error("SUPABASE_URL is required")
+if (!nextPubicSupabaseUrl) {
+  throw new Error("SUPABASE_URL is required");
 }
 
-if (!supabaseServiceRoleKey) {
-  throw new Error("SUPABASE_SERVICE_ROLE_KEY is required")
+if (!supabasePublishableKey) {
+  throw new Error("SUPABASE_PUBLISHABLE_KEY is required");
 }
 
-export const supabaseAdmin = createClient(supabaseUrl, supabaseServiceRoleKey, {
+if (!supabaseSecretKey) {
+  throw new Error("SUPABASE_SECRET_KEY is required");
+}
+
+const options = {
   auth: {
     autoRefreshToken: false,
     persistSession: false,
+    detectSessionInUrl: false,
   },
-})
+};
+
+export const supabase = createClient(
+  nextPubicSupabaseUrl,
+  supabasePublishableKey,
+  options
+);
+
+export const supabaseAdmin = createClient(
+  nextPubicSupabaseUrl,
+  supabaseSecretKey,
+  options
+);
