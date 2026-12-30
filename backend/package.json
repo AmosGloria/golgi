@@ -1,26 +1,34 @@
 {
   "name": "backend",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "server.js",
   "private": true,
   "type": "module",
   "engines": {
     "node": ">=24.0.0"
   },
   "scripts": {
-    "start": "node server.js",
-    "devstart": "node --watch server.js"
+    "dev": "tsx watch src/server.ts",
+    "devstart": "npm run dev",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.121.0",
+    "cors": "^2.8.6",
     "debug": "^4.4.3",
+    "dotenv": "^18.0.10",
     "express": "^5.3.0",
     "http-errors": "^2.0.1",
     "morgan": "^1.12.1",
     "pug": "^3.0.4"
   },
   "devDependencies": {
+    "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
-    "@types/node": "^26.6.12",
+    "@types/node": "^24.19.5",
+    "tsx": "^4.23.18",
     "typescript": "^7.1.2"
   }
 }

@@ -1,0 +1,7 @@
+node_modules/
+*.log
+.env
+database-password.md
+prd.md
+!.env.example
+dist/
