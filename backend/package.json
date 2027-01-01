@@ -28,6 +28,7 @@
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "@types/node": "^24.19.5",
+    "supabase": "3.8.0",
     "tsx": "^4.23.18",
     "typescript": "^7.1.2"
   }
